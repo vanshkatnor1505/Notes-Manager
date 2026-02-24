@@ -1,0 +1,160 @@
+.page {
+  min-height: 100vh;
+  padding: 2rem;
+  background: var(--bg);
+}
+.hero {
+  display: flex;
+  gap: 2rem;
+  align-items: center;
+  justify-content: space-between;
+  padding: 2rem;
+  border-radius: 14px;
+  background: linear-gradient(135deg, rgba(99,102,241,0.12), rgba(59,130,246,0.06));
+  margin-bottom: 2rem;
+}
+
+.heroLeft {
+  max-width: 60%;
+}
+
+.title {
+  font-size: 2.2rem;
+  margin-bottom: 0.4rem;
+  font-weight: 700;
+}
+
+.subtitle {
+  color: var(--text);
+  opacity: 0.85;
+  margin-bottom: 1rem;
+}
+
+.welcome {
+  font-size: 1rem;
+  margin: 0.2rem 0 0.6rem 0;
+  color: var(--text);
+  opacity: 0.95;
+}
+
+.ctas {
+  display: flex;
+  gap: 0.6rem;
+  margin-top: 0.6rem;
+}
+
+.primary {
+  background: linear-gradient(90deg, var(--accent), #7c3aed);
+  color: white;
+  padding: 0.6rem 0.9rem;
+  border-radius: 10px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.ghost {
+  background: transparent;
+  border: 1px solid rgba(0,0,0,0.06);
+  padding: 0.5rem 0.8rem;
+  border-radius: 10px;
+}
+
+.heroRight {
+  display: flex;
+  gap: 1rem;
+}
+
+.stats {
+  display: flex;
+  gap: 0.8rem;
+}
+
+.statCard {
+  background: var(--card);
+  padding: 0.8rem 1rem;
+  border-radius: 12px;
+  display: flex;
+  gap: 0.8rem;
+  align-items: center;
+  min-width: 110px;
+}
+
+.statIcon {
+  background: rgba(0,0,0,0.06);
+  padding: 8px;
+  border-radius: 8px;
+}
+
+.statValue {
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+.statLabel {
+  font-size: 0.8rem;
+  opacity: 0.75;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.25rem;
+}
+
+.card {
+  background: linear-gradient(180deg, rgba(255,255,255,0.02), transparent);
+  border-radius: 12px;
+  padding: 1.2rem;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+  display: flex;
+  align-items: center;
+}
+
+.cardInner {
+  display: flex;
+  flex-direction: column;
+}
+
+.cardTitle {
+  font-size: 1.05rem;
+}
+
+.cardText {
+  color: var(--text);
+  opacity: 0.8;
+  font-weight: 400;
+  margin-top: 0.5rem;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 14px 40px rgba(2,6,23,0.35);
+}
+
+@media (max-width: 720px) {
+  .hero {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .heroLeft {
+    max-width: 100%;
+  }
+
+  .heroRight {
+    width: 100%;
+  }
+
+  .stats {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}

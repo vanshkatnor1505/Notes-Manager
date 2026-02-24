@@ -1,0 +1,152 @@
+/* ===== Overlay ===== */
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: radial-gradient(
+      circle at top,
+      rgba(99, 102, 241, 0.12),
+      transparent 60%
+    ),
+    rgba(0, 0, 0, 0.65);
+  backdrop-filter: blur(10px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+/* ===== Modal ===== */
+.modal {
+  background: linear-gradient(
+    180deg,
+    rgba(22, 22, 26, 0.95),
+    rgba(16, 16, 20, 0.98)
+  );
+  color: #fff;
+  width: 100%;
+  max-width: 540px;
+  border-radius: 18px;
+  padding: 1.75rem;
+  box-shadow:
+    0 30px 80px rgba(0, 0, 0, 0.7),
+    inset 0 1px 0 rgba(255, 255, 255, 0.04);
+  animation: modalIn 0.28s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* ===== Header ===== */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.2rem;
+}
+
+.header h2 {
+  margin: 0;
+  font-size: 1.25rem;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+}
+
+.header button {
+  background: transparent;
+  border: none;
+  color: #9ca3af;
+  font-size: 1.25rem;
+  cursor: pointer;
+  padding: 0.25rem;
+  border-radius: 6px;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.header button:hover {
+  background: rgba(255, 255, 255, 0.06);
+  color: #fff;
+}
+
+/* ===== Form ===== */
+.form {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 0.9rem;
+}
+
+.form textarea,
+.form input {
+  width: 100%;
+  background: rgba(30, 30, 36, 0.9);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 10px;
+  padding: 0.65rem 0.75rem;
+  color: #e5e7eb;
+  font-size: 0.9rem;
+  transition: border 0.15s ease, box-shadow 0.15s ease;
+}
+
+.form textarea {
+  resize: vertical;
+  min-height: 90px;
+}
+
+.form input::placeholder,
+.form textarea::placeholder {
+  color: #6b7280;
+}
+
+.form input:focus,
+.form textarea:focus {
+  outline: none;
+  border-color: #6366f1;
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.25);
+}
+
+/* ===== Actions ===== */
+.actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.7rem;
+  margin-top: 0.8rem;
+}
+
+.actions button {
+  padding: 0.55rem 1rem;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: background 0.15s ease, transform 0.1s ease;
+}
+
+.actions button:first-child {
+  background: rgba(255, 255, 255, 0.08);
+  color: #d1d5db;
+}
+
+.actions button:first-child:hover {
+  background: rgba(255, 255, 255, 0.14);
+}
+
+.primary {
+  background: linear-gradient(
+    135deg,
+    #6366f1,
+    #4f46e5
+  );
+  color: #fff;
+}
+
+.primary:hover {
+  transform: translateY(-1px);
+}
+
+/* ===== Animation ===== */
+@keyframes modalIn {
+  from {
+    transform: translateY(12px) scale(0.96);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0) scale(1);
+    opacity: 1;
+  }
+}

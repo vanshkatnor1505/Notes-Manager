@@ -1,0 +1,18 @@
+.actions {
+  margin-top: 12px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.preview {
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.delete {
+  background: none;
+  border: none;
+  color: #ff6b6b;
+  cursor: pointer;
+}

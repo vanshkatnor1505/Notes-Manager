@@ -1,0 +1,13 @@
+:root {
+  --bg: #ffffff;
+  --text: #121212;
+  --card: #f2f2f2;
+  --accent: #6366f1;
+}
+
+[data-theme="dark"] {
+  --bg: #0b0b12;
+  --text: #eaeaf0;
+  --card: #161625;
+  --accent: #8b5cf6;
+}
